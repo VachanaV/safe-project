@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SafeRoute</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Leaflet CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- 🔍 Search Bar -->
+  <div class="search-bar">
+    <input id="start" placeholder="Start location">
+    <input id="destination" placeholder="Destination">
+    <button id="routeBtn">Search Route</button>
+  </div>
+
+  <!-- 🗺️ Map -->
+  <div id="map"></div>
+
+  <!-- 🚨 SOS Button -->
+  <button class="sos-btn">SOS</button>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- Your JS Files -->
+  <script src="js/map.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/sos.js"></script>
+
+</body>
+</html>
